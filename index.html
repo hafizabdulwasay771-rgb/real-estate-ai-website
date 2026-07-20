@@ -1,15 +1,147 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dream Homes Pakistan</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<h1>🏡 Dream Homes Pakistan</h1>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">🏡 Dream Homes Pakistan</div>
 
-<h2>Welcome to My AI Real Estate Website</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
 
-<p>This website is connected to an AI Lead Qualification System built with n8n.</p>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <h1>Find Your Dream Property Today</h1>
+
+        <p>Buy, Sell and Invest in Pakistan's Best Real Estate.</p>
+
+        <button onclick="scrollToProperties()">Browse Properties</button>
+
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="properties" id="properties">
+
+        <h2>Featured Properties</h2>
+
+        <div class="property-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600" alt="Luxury Villa">
+
+                <h3>Luxury Villa</h3>
+
+                <p>DHA Lahore</p>
+
+                <h4>PKR 2.5 Crore</h4>
+
+                <button>View Details</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=600" alt="Apartment">
+
+                <h3>Modern Apartment</h3>
+
+                <p>Bahria Town</p>
+
+                <h4>PKR 95 Lakh</h4>
+
+                <button>View Details</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1448630360428-65456885c650?w=600" alt="Plot">
+
+                <h3>Residential Plot</h3>
+
+                <p>Gulberg Islamabad</p>
+
+                <h4>PKR 1.8 Crore</h4>
+
+                <button>View Details</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <h2>About Dream Homes Pakistan</h2>
+
+        <p>
+            Dream Homes Pakistan helps buyers and investors find premium
+            residential and commercial properties across Pakistan.
+            Our AI-powered lead qualification system analyzes every inquiry
+            and responds automatically.
+        </p>
+
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact" id="contact">
+
+        <h2>Property Inquiry</h2>
+
+        <form id="leadForm">
+
+            <input type="text" id="name" placeholder="Full Name" required>
+
+            <input type="email" id="email" placeholder="Email Address" required>
+
+            <input type="text" id="phone" placeholder="Phone Number" required>
+
+            <input type="text" id="city" placeholder="City" required>
+
+            <select id="property_type">
+                <option>5 Marla Plot</option>
+                <option>10 Marla Plot</option>
+                <option>House</option>
+                <option>Apartment</option>
+            </select>
+
+            <input type="number" id="budget" placeholder="Budget">
+
+            <select id="purpose">
+                <option>Investment</option>
+                <option>Residence</option>
+            </select>
+
+            <select id="timeline">
+                <option>Immediately</option>
+                <option>1 Month</option>
+                <option>3 Months</option>
+                <option>6 Months</option>
+            </select>
+
+            <textarea id="message" rows="5"
+                placeholder="Tell us about your requirements"></textarea>
+
+            <button type="submit">Submit Inquiry</button>
+
+        </form>
+
+    </section>
+
+    <script src="script.js"></script>
 
 </body>
+
 </html>
